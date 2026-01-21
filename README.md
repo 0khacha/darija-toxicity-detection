@@ -1,5 +1,5 @@
 # Darija Toxicity Detection 🛡️
-A specialized NLP pipeline for detecting toxic content (insults, hate speech, spam) in **Moroccan Darija** and **Arabizi** using transformer-based models.
+A specialized NLP pipeline for detecting toxic content (bad words, insults, hate speech, spam) in **Moroccan Darija** and **Arabizi** using transformer-based models.
 
 This project tackles the unique challenge of "Arabizi" (Arabic chat alphabet latin), where numbers are used as letters (e.g., `3` for `ع`, `7` for `ح`) and informal spelling is common.
 
@@ -70,7 +70,7 @@ print(f"Probabilities: {probs}")
 ### Batch Processing
 
 ```python
-texts = ["salam 3likom", "kifach nta", "llah i3tek sa7a"]
+texts = ["salam 3likom", "llah i3tik dl", "llah i3tek sa7a","rak stupid"]
 
 for text in texts:
     label, probs = predictor.predict_toxicity(text)
